@@ -1,0 +1,243 @@
+/* Website color palette */
+
+:root {
+    --primary: #315B28;
+    --secondary: #254820;
+    --accent: #8CC96E;
+    --light-green: #C9F08C;
+    --background: #F5FAEF;
+    --white: #FFFFFF;
+    --text: #172412;
+    --border: #A8C99A;
+    --outline: #172412;
+}
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background-color: var(--accent);
+    color: var(--text);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: var(--primary);
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 16px 20px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: var(--secondary);
+    text-decoration: underline;
+}
+
+/* Homepage hero section */
+
+.hero {
+    background-color: var(--light-green);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: 2.3rem;
+    margin-top: 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 14px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--secondary);
+    text-decoration: underline;
+}
+
+/* Learning section */
+
+.learning-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.learning-section h2 {
+    text-align: center;
+    color: var(--primary);
+}
+
+/* Card Layout */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    background-color: var(--accent);
+    color: var(--text);
+    text-align: center;
+    margin: 0;
+    padding: 18px;
+}
+
+.card p {
+    padding: 0 25px;
+    margin: 20px 0;
+}
+
+.card .button {
+    margin: auto 20px 20px;
+}
+
+/* Safety tip section */
+
+.safety-tip {
+    max-width: 1160px;
+    margin: 20px auto 40px;
+    padding: 25px;
+    background-color: var(--light-green);
+    border-left: 6px solid var(--primary);
+    border-radius: 6px;
+}
+
+.safety-tip h2 {
+    color: var(--primary);
+    margin-top: 0;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--outline);
+    outline-offset: 4px;
+    box-shadow: 0 0 0 4px var(--white);
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: var(--white);
+    color: var(--primary);
+    padding: 12px;
+}
+
+.skip-link:focus {
+    top: 10px;
+    z-index: 10;
+}
+
+/* Responsive mobile layout */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .safety-tip {
+        margin: 20px;
+    }
+
+    .button {
+        padding: 14px 18px;
+    }
+}
